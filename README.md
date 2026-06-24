@@ -1,4 +1,10 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PCMart - E-Commerce & CRM System
+
+🚀 **Live Production Link**: [pcmart-delta.vercel.app](https://pcmart-delta.vercel.app)
+
+This is a modern, high-end e-commerce and CRM web application built using Next.js 16, React 19, Tailwind CSS v4, and integrated with the Razorpay payment gateway.
+
+---
 
 ## Getting Started
 
